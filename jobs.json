@@ -16,78 +16,6 @@
   "added": "2026-11-25"
  },
  {
-  "company": "Anduril Industries",
-  "title": "2027 Business Systems Engineer Intern",
-  "location": "Costa Mesa, California, United States",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5300647007?gh_jid=5300647007",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
-  "company": "Anduril Industries",
-  "title": "2027 Engineering Systems Intern",
-  "location": "Costa Mesa, California, United States",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5302147007?gh_jid=5302147007",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
-  "company": "Anduril Industries",
-  "title": "2027 Firmware Engineer Intern",
-  "location": "Costa Mesa, California, United States",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
-  "company": "Anduril Industries",
-  "title": "2027 Flight Software Engineer Intern",
-  "location": "Costa Mesa, California, United States",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5239083007?gh_jid=5239083007",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
-  "company": "Anduril Industries",
-  "title": "2027 Machine Learning Engineer Intern",
-  "location": "Santa Ana, California, United States",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
-  "company": "Anduril Industries",
-  "title": "2027 Software Engineer Intern",
-  "location": "Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
-  "company": "Anduril Industries",
-  "title": "2027 Systems Engineer Intern",
-  "location": "Boston, Massachusetts, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Reston, Virginia, United States; Seattle, Washington, United States",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257690007?gh_jid=5257690007",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
-  "company": "Anduril Industries",
-  "title": "Winter 2027 Software Engineer Co-op",
-  "location": "Quincy, Massachusetts, United States",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007",
-  "term": "Winter 2027",
-  "added": "2026-11-25"
- },
- {
-  "company": "Anduril Industries",
-  "title": "Winter 2027 Systems Engineer Co-op",
-  "location": "Quincy, Massachusetts, United States",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236599007?gh_jid=5236599007",
-  "term": "Winter 2027",
-  "added": "2026-11-25"
- },
- {
   "company": "AppLovin",
   "title": "Platform Partnerships Intern",
   "location": "Palo Alto, CA",
@@ -538,16 +466,16 @@
  {
   "company": "Stripe",
   "title": "Master's Machine Learning Engineer, Intern",
-  "location": "Toronto",
-  "url": "https://stripe.com/jobs/search?gh_jid=8333122",
+  "location": "San Francisco, New York City, Seattle",
+  "url": "https://stripe.com/jobs/search?gh_jid=8333074",
   "term": "Other terms",
   "added": "2026-11-25"
  },
  {
   "company": "Stripe",
   "title": "Master's Machine Learning Engineer, Intern",
-  "location": "San Francisco, New York City, Seattle",
-  "url": "https://stripe.com/jobs/search?gh_jid=8333074",
+  "location": "Toronto",
+  "url": "https://stripe.com/jobs/search?gh_jid=8333122",
   "term": "Other terms",
   "added": "2026-11-25"
  },
@@ -962,14 +890,6 @@
  {
   "company": "Rocket Lab Corporation",
   "title": "Ground Systems Engineering Intern Spring 2027",
-  "location": "Stennis Space Center, MS",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8007204003",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
-  "company": "Rocket Lab Corporation",
-  "title": "Ground Systems Engineering Intern Spring 2027",
   "location": "Middle River, MD",
   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042094003",
   "term": "Other terms",
@@ -977,10 +897,10 @@
  },
  {
   "company": "Rocket Lab Corporation",
-  "title": "Ground Systems Engineering Intern Summer 2027",
-  "location": "Middle River, MD",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042092003",
-  "term": "Summer 2027",
+  "title": "Ground Systems Engineering Intern Spring 2027",
+  "location": "Stennis Space Center, MS",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8007204003",
+  "term": "Other terms",
   "added": "2026-11-25"
  },
  {
@@ -993,9 +913,9 @@
  },
  {
   "company": "Rocket Lab Corporation",
-  "title": "Systems Engineering Intern Summer 2027",
-  "location": "Pasadena, CA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
+  "title": "Ground Systems Engineering Intern Summer 2027",
+  "location": "Middle River, MD",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042092003",
   "term": "Summer 2027",
   "added": "2026-11-25"
  },
@@ -1004,6 +924,14 @@
   "title": "Systems Engineering Intern Summer 2027",
   "location": "Tucson, AZ",
   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
+  "term": "Summer 2027",
+  "added": "2026-11-25"
+ },
+ {
+  "company": "Rocket Lab Corporation",
+  "title": "Systems Engineering Intern Summer 2027",
+  "location": "Pasadena, CA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
   "term": "Summer 2027",
   "added": "2026-11-25"
  },
@@ -1097,7 +1025,55 @@
  },
  {
   "company": "Bandwidth",
-  "title": "Software Engineer Intern - Summer 2027",
+  "title": "Software Engineer Intern (Accounts) - Summer 2027",
+  "location": "Raleigh, NC",
+  "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414448",
+  "term": "Summer 2027",
+  "added": "2026-11-30"
+ },
+ {
+  "company": "Bandwidth",
+  "title": "Software Engineer Intern (Billing) - Summer 2027",
+  "location": "Raleigh, NC",
+  "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414452",
+  "term": "Summer 2027",
+  "added": "2026-11-30"
+ },
+ {
+  "company": "Bandwidth",
+  "title": "Software Engineer Intern (Emergency Services) - Summer 2027",
+  "location": "Raleigh, NC",
+  "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414430",
+  "term": "Summer 2027",
+  "added": "2026-11-30"
+ },
+ {
+  "company": "Bandwidth",
+  "title": "Software Engineer Intern (Numbers) - Summer 2027",
+  "location": "Raleigh, NC",
+  "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414440",
+  "term": "Summer 2027",
+  "added": "2026-11-30"
+ },
+ {
+  "company": "Bandwidth",
+  "title": "Software Engineer Intern (Programmable Voice) - Summer 2027",
+  "location": "Raleigh, NC",
+  "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414426",
+  "term": "Summer 2027",
+  "added": "2026-11-30"
+ },
+ {
+  "company": "Bandwidth",
+  "title": "Software Engineer Intern (Trust) - Summer 2027",
+  "location": "Raleigh, NC",
+  "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414436",
+  "term": "Summer 2027",
+  "added": "2026-11-30"
+ },
+ {
+  "company": "Bandwidth",
+  "title": "Software Engineer Intern (Voice) - Summer 2027",
   "location": "Raleigh, NC",
   "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414444",
   "term": "Summer 2027",
@@ -1472,78 +1448,6 @@
   "added": "2026-11-25"
  },
  {
-  "company": "Zoox",
-  "title": "AI Engineering Intern, Operational Safety [Summer 2027]",
-  "location": "Foster City, CA",
-  "url": "https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
-  "term": "Summer 2027",
-  "added": "2026-11-25"
- },
- {
-  "company": "Zoox",
-  "title": "Data Science Intern [Summer 2027]",
-  "location": "Foster City, CA / Boston, MA",
-  "url": "https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97",
-  "term": "Summer 2027",
-  "added": "2026-11-25"
- },
- {
-  "company": "Zoox",
-  "title": "Data Scientist Intern [Summer 2027]",
-  "location": "Foster City, CA",
-  "url": "https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db",
-  "term": "Summer 2027",
-  "added": "2026-11-25"
- },
- {
-  "company": "Zoox",
-  "title": "Hardware Engineer Intern, Vehicle Systems [Summer 2027]",
-  "location": "Foster City, CA",
-  "url": "https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b",
-  "term": "Summer 2027",
-  "added": "2026-11-25"
- },
- {
-  "company": "Zoox",
-  "title": "Information Technology & Applications Intern [Summer 2027]",
-  "location": "Foster City, CA",
-  "url": "https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558",
-  "term": "Summer 2027",
-  "added": "2026-11-25"
- },
- {
-  "company": "Zoox",
-  "title": "Software Engineer Intern, Software Platforms & Product [Summer 2027]",
-  "location": "Foster City, CA",
-  "url": "https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520",
-  "term": "Summer 2027",
-  "added": "2026-11-25"
- },
- {
-  "company": "Zoox",
-  "title": "Software Engineer Intern, Software Systems [Summer 2027]",
-  "location": "Foster City, CA",
-  "url": "https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20",
-  "term": "Summer 2027",
-  "added": "2026-11-25"
- },
- {
-  "company": "Zoox",
-  "title": "Supply Chain AI Intern [Summer 2027]",
-  "location": "Foster City, CA",
-  "url": "https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8",
-  "term": "Summer 2027",
-  "added": "2026-11-26"
- },
- {
-  "company": "Zoox",
-  "title": "Systems & Safety Engineering Intern [Summer 2027]",
-  "location": "Foster City, CA",
-  "url": "https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f",
-  "term": "Summer 2027",
-  "added": "2026-11-25"
- },
- {
   "company": "Veeva",
   "title": "Intern Software Engineer (Summer 2027)",
   "location": "Massachusetts - Boston",
@@ -1581,14 +1485,6 @@
   "location": "San Francisco, California / New York, New York",
   "url": "https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c",
   "term": "Summer 2027",
-  "added": "2026-11-25"
- },
- {
-  "company": "Notion",
-  "title": "Software Engineer Intern, Mobile (Winter 2027)",
-  "location": "San Francisco, California / New York, New York",
-  "url": "https://jobs.ashbyhq.com/notion/2b587e66-deac-421a-a824-9415ba78b5a7",
-  "term": "Winter 2027",
   "added": "2026-11-25"
  },
  {
@@ -1934,117 +1830,5 @@
   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-Hardware-Engineering-Intern_JR0287533",
   "term": "Other terms",
   "added": "2026-11-25"
- },
- {
-  "company": "Intel",
-  "title": "Research Scientist Intern - Graphics, ML",
-  "location": "Virtual US",
-  "url": "https://intel.wd1.myworkdayjobs.com/External/job/Virtual-US/Research-Scientist-Intern---Graphics--ML_JR0287525",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
-  "company": "Intel",
-  "title": "Intern – Software Asset Management Analyst",
-  "location": "Costa Rica, San Jose",
-  "url": "https://intel.wd1.myworkdayjobs.com/External/job/Costa-Rica-San-Jose/Intern---Software-Asset-Management-Analyst_JR0289430",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
-  "company": "Paypal",
-  "title": "Data Scientist Intern - Summer 2027",
-  "location": "San Jose, California, United States of America",
-  "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Data-Scientist-Intern---Summer-2027_R0138582",
-  "term": "Summer 2027",
-  "added": "2026-11-28"
- },
- {
-  "company": "Paypal",
-  "title": "Mobile Engineer Intern - Summer 2027",
-  "location": "San Jose California United States of America",
-  "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583",
-  "term": "Summer 2027",
-  "added": "2026-11-28"
- },
- {
-  "company": "Paypal",
-  "title": "Software Engineer Intern - Summer 2027",
-  "location": "San Jose California United States of America",
-  "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586",
-  "term": "Summer 2027",
-  "added": "2026-11-28"
- },
- {
-  "company": "Paypal",
-  "title": "Machine Learning Engineer Intern - Summer 2027",
-  "location": "San Jose, California, United States of America",
-  "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581",
-  "term": "Summer 2027",
-  "added": "2026-11-28"
- },
- {
-  "company": "Analogdevices",
-  "title": "Information Technology Intern",
-  "location": "US MA Wilmington",
-  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Information-Technology-Intern_R269552",
-  "term": "Other terms",
-  "added": "2026-11-29"
- },
- {
-  "company": "Analogdevices",
-  "title": "Embedded Software Engineer Intern",
-  "location": "US MA Wilmington",
-  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Embedded-Software-Engineer-Intern_R266132",
-  "term": "Other terms",
-  "added": "2026-11-29"
- },
- {
-  "company": "Analogdevices",
-  "title": "Software Tools Engineering Intern",
-  "location": "United Kingdom, Edinburgh, SC, Freer",
-  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Software-Tools-Engineering-Intern_R267128",
-  "term": "Other terms",
-  "added": "2026-11-29"
- },
- {
-  "company": "Analogdevices",
-  "title": "Embedded Software Engineer Intern",
-  "location": "US, TX, Austin, Plaza on the Lake",
-  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-TX-Austin-Plaza-on-the-Lake/Embedded-Software-Engineer-Intern_R269548",
-  "term": "Other terms",
-  "added": "2026-11-29"
- },
- {
-  "company": "Analogdevices",
-  "title": "Embedded Systems Co-Op",
-  "location": "US, MA, Boston",
-  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Embedded-Systems-Co-Op_R267689",
-  "term": "Other terms",
-  "added": "2026-11-29"
- },
- {
-  "company": "Analogdevices",
-  "title": "DevOps Co-Op",
-  "location": "US, MA, Boston",
-  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/DevOps-Co-Op_R267690",
-  "term": "Other terms",
-  "added": "2026-11-29"
- },
- {
-  "company": "Analogdevices",
-  "title": "Machine Learning for Computational Sensing Research Intern",
-  "location": "US, MA, Boston",
-  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Machine-Learning-for-Computational-Sensing-Research-Intern_R268371",
-  "term": "Other terms",
-  "added": "2026-11-29"
- },
- {
-  "company": "Marvell",
-  "title": "Applied AI/ML Research Scientist Intern",
-  "location": "Santa Clara, CA",
-  "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847-1",
-  "term": "Other terms",
-  "added": "2026-11-29"
  }
 ]
