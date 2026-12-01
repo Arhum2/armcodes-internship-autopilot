@@ -74,6 +74,8 @@ dates and work eligibility vary.
 | Company | Role | Location | Added | Apply |
 | --- | --- | --- | --- | --- |
 | Cohere | Machine Learning Intern/Co-op (Winter 2027) | Canada / Europe / United States / United Kingdom | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b) |
+| Anduril Industries | Winter 2027 Software Engineer Co-op | Quincy, Massachusetts, United States | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007) |
+| Anduril Industries | Winter 2027 Systems Engineer Co-op | Quincy, Massachusetts, United States | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236599007?gh_jid=5236599007) |
 | Astranis | Automation & Controls Engineering Intern (Winter 2027) | San Francisco | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4718203006) |
 | Astranis | Embedded Software Developer, Network/Payload Intern (Winter 2027) | San Francisco | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704571006) |
 | Astranis | Flight Software Intern (Winter 2027) | San Francisco | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704595006) |
@@ -114,15 +116,18 @@ dates and work eligibility vary.
 | Bandwidth | Software Engineer Intern (Voice) - Summer 2027 | Raleigh, NC | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8414444) |
 | Belvederetrading | Quantitative Trading Intern - Summer 2027 | Chicago, Illinois | 2026-11-25 | [Apply](https://jobs.lever.co/belvederetrading/cbde47db-c60b-4339-a8f4-a8e4f30505ab) |
 | Benchling | Software Engineer, Intern (Summer 2027) | San Francisco, CA | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/benchling/96370d1b-d35e-446b-8e26-dce088860099) |
+| Bosch Group | Creative Intern - AI + Automation - Summer 2027 - Diablo Tools | Atlanta, GA, United States | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164346496) |
+| Bosch Group | Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools | Atlanta, GA, United States | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164349935) |
+| Bosch Group | Video Production Intern - AI & Automation - Summer 2027 - Diablo Tools | Atlanta, GA, United States | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164350259) |
 | DoorDash USA | Machine Learning Intern (Masters) - Summer 2027 | San Francisco, CA; Sunnyvale, CA ; New York City, NY; Seattle, WA | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8204111) |
 | DoorDash USA | Software Engineer, Intern (Summer 2027) - US | New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8171041) |
 | DoorDash USA | Software Engineer, Intern - Labs (Summer 2027) | San Francisco, CA; Sunnyvale, CA | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8263774) |
 | Figma | Software Engineer Intern (Summer 2027) | San Francisco, CA • New York, NY | 2026-11-25 | [Apply](https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004) |
+| Gusto, Inc. | Software Engineer Internship (Summer 2027) | New York, NY - Hybrid; San Francisco, CA - Hybrid | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/gusto/jobs/8415853) |
 | IMC | Machine Learning Engineer Intern - Summer 2027 | New York, United States | 2026-11-25 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4962456101) |
 | IMC | Quant Performance Engineer Intern - Summer 2027 | Chicago, United States | 2026-11-25 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4842595101) |
 | IMC | Quantitative Research Intern (BS/MS) - Summer 2027 | Chicago, United States | 2026-11-25 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4907399101) |
 | IMC | Quantitative Trader Intern - Summer 2027 | Chicago, United States | 2026-11-25 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4823923101) |
-| IMC | Software Engineer Intern - Summer 2027 | Chicago, United States | 2026-11-25 | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/4823924101) |
 | Lucid Motors | Intern, ADAS Platform Tools, Summer 2027 | Newark, CA | 2026-11-25 | [Apply](https://lucidmotors.com/careers/search/5290796007?gh_jid=5290796007) |
 | Lucid Motors | Intern, ADAS Systems, Summer 2027 | Newark, CA | 2026-11-25 | [Apply](https://lucidmotors.com/careers/search/5290790007?gh_jid=5290790007) |
 | Lucid Motors | Intern, AI & Data (Applied AI/Machine Learning), Summer 2027 | Newark, CA | 2026-11-25 | [Apply](https://lucidmotors.com/careers/search/5290919007?gh_jid=5290919007) |
@@ -135,8 +140,8 @@ dates and work eligibility vary.
 | Lucid Motors | Intern, Software Engineer, SDET, Summer 2027 | Newark, CA | 2026-11-25 | [Apply](https://lucidmotors.com/careers/search/5290911007?gh_jid=5290911007) |
 | Lucid Motors | Intern, Software QA Engineer, Infotainment, Summer 2027 | Newark, CA | 2026-11-25 | [Apply](https://lucidmotors.com/careers/search/5290925007?gh_jid=5290925007) |
 | Lucid Motors | Product Security Engineering Intern, Summer 2027 | Newark, CA | 2026-11-25 | [Apply](https://lucidmotors.com/careers/search/5290941007?gh_jid=5290941007) |
-| Lyft | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | New York, NY | 2026-11-25 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) |
 | Lyft | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | San Francisco, CA | 2026-11-25 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) |
+| Lyft | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | New York, NY | 2026-11-25 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) |
 | Lyft | Software Engineer Intern, Backend (Summer 2027 - SF) | San Francisco, CA | 2026-11-25 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767726002?gh_jid=8767726002) |
 | NBCUniversal | Advertising & Partnerships: Data Science Internship – Summer 2027 | New York, NY, United States | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000160689930) |
 | NBCUniversal | Media Tech: Cybersecurity, Governance & Security Engineering Internships – Summer 2027 | New York, NY, United States | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000160654878) |
@@ -152,6 +157,8 @@ dates and work eligibility vary.
 | Point72 | 2027 Summer Internship – Software Engineer | New York, NY | 2026-11-25 | [Apply](https://boards.greenhouse.io/point72/jobs/8885733002?gh_jid=8885733002) |
 | Point72 | Summer 2027 Quantitative Research Internship | New York | 2026-11-25 | [Apply](https://boards.greenhouse.io/point72/jobs/7297642002?gh_jid=7297642002) |
 | Riot Games | Data Engineering Intern - Summer 2027 | Los Angeles, USA | 2026-11-25 | [Apply](https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716) |
+| Robinhood | Corporate Systems Intern (Summer 2027) | Menlo Park, CA | 2026-12-01 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411) |
+| Robinhood | Software Engineering Intern, iOS (Summer 2027) | Menlo Park, CA | 2026-12-01 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) |
 | Rocket Lab Corporation | Flight Software Intern Summer 2027 | Littleton, CO | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7989722003) |
 | Rocket Lab Corporation | Fluid Systems Intern Summer 2027 | Long Beach, CA | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7986794003) |
 | Rocket Lab Corporation | Ground Systems Engineering Intern Summer 2027 | Stennis Space Center, MS | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8007202003) |
@@ -164,9 +171,8 @@ dates and work eligibility vary.
 | ServiceNow | AI Engineering - Assoc Software Engineer Internships - Summer 2027 (Bachelors) | Santa Clara, CALIFORNIA, United States | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/ServiceNow/744000155345889) |
 | ServiceNow | AI Engineering - Software Engineer Internships - Summer 2027 (Masters) | Santa Clara, CALIFORNIA, United States | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/ServiceNow/744000155345689) |
 | Sierra | Software Engineer Intern, Agent (Summer 2027) | San Francisco, CA / New York, NY | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e) |
-| Sigma Computing | Software Engineering Intern (Summer 2027) | San Francisco, CA | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/sigmacomputing/jobs/7850795003) |
 | Sigma Computing | Software Engineering Intern (Summer 2027) | New York, NY | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/sigmacomputing/jobs/8001295003) |
-| SpaceXSI | Summer 2027 Software Engineering Internship/Co-op | Palo Alto, CA | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/xai/jobs/5255111007) |
+| Sigma Computing | Software Engineering Intern (Summer 2027) | San Francisco, CA | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/sigmacomputing/jobs/7850795003) |
 | Stripe | High School Internship, Software Engineering (Summer 2027) | Seattle, San Francisco | 2026-11-25 | [Apply](https://stripe.com/jobs/search?gh_jid=8241260) |
 | Stripe | Software Engineer, Intern (Summer) | San Francisco, Seattle, New York City | 2026-11-25 | [Apply](https://stripe.com/jobs/search?gh_jid=8128745) |
 | Tanium | Software Engineering Intern – Summer 2027 | Durham, NC (Hybrid); Emeryville, CA (Hybrid) | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8181017) |
@@ -175,6 +181,15 @@ dates and work eligibility vary.
 | Veeva | Intern Software Engineer (Summer 2027) | Massachusetts - Boston | 2026-11-26 | [Apply](https://jobs.lever.co/veeva/4738ae75-9f7b-4082-b129-69fb82f6d7b2) |
 | Waymo | 2027 Summer Intern, BS/MS, Software Engineer, Multiverse | San Francisco, California, USA | 2026-11-25 | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8350832) |
 | Western Digital | Summer 2027 Intern - Software Engineering | San Jose, CA, United States | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000160975819) |
+| Zoox | AI Engineering Intern, Operational Safety (Summer 2027) | Foster City, CA | 2026-12-01 | [Apply](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1) |
+| Zoox | Data Science Intern (Summer 2027) | Foster City, CA / Boston, MA | 2026-12-01 | [Apply](https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97) |
+| Zoox | Data Scientist Intern (Summer 2027) | Foster City, CA | 2026-12-01 | [Apply](https://jobs.lever.co/zoox/0f42ac76-3821-4805-8b59-446477d1e1db) |
+| Zoox | Hardware Engineer Intern, Vehicle Systems (Summer 2027) | Foster City, CA | 2026-12-01 | [Apply](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b) |
+| Zoox | Information Technology & Applications Intern (Summer 2027) | Foster City, CA | 2026-12-01 | [Apply](https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558) |
+| Zoox | Software Engineer Intern, Software Platforms & Product (Summer 2027) | Foster City, CA | 2026-12-01 | [Apply](https://jobs.lever.co/zoox/88f6cb68-1534-44af-80db-10e43c203520) |
+| Zoox | Software Engineer Intern, Software Systems (Summer 2027) | Foster City, CA | 2026-12-01 | [Apply](https://jobs.lever.co/zoox/8b32157b-ab44-4078-85ea-1d8d7b747a20) |
+| Zoox | Supply Chain AI Intern (Summer 2027) | Foster City, CA | 2026-12-01 | [Apply](https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8) |
+| Zoox | Systems & Safety Engineering Intern (Summer 2027) | Foster City, CA | 2026-12-01 | [Apply](https://jobs.lever.co/zoox/442845d1-33b0-4801-a553-7fd9b806e46f) |
 
 ## Other terms
 
@@ -187,6 +202,14 @@ dates and work eligibility vary.
 | Tower Research Capital | Stagiaire en machine learning / Machine Learning Intern | Montreal | 2026-11-25 | [Apply](https://www.tower-research.com/open-positions/?gh_jid=7077280) |
 | Airbnb | Software Engineering Intern (BS/MS) | San Francisco, California | 2026-11-25 | [Apply](https://careers.airbnb.com/positions/8360478?gh_jid=8360478) |
 | Amperity | Intern - Software Development Engineer | Seattle, WA | 2026-11-25 | [Apply](https://amperity.com/careers?gh_jid=8393990#openpositions) |
+| Anduril Industries | 2027 Business Systems Engineer Intern | Costa Mesa, California, United States | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5300647007?gh_jid=5300647007) |
+| Anduril Industries | 2027 Business Systems Engineer Intern - AES | Costa Mesa, California, United States | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007) |
+| Anduril Industries | 2027 Engineering Systems Intern | Costa Mesa, California, United States | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5302147007?gh_jid=5302147007) |
+| Anduril Industries | 2027 Firmware Engineer Intern | Costa Mesa, California, United States | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007) |
+| Anduril Industries | 2027 Flight Software Engineer Intern | Costa Mesa, California, United States | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5239083007?gh_jid=5239083007) |
+| Anduril Industries | 2027 Machine Learning Engineer Intern | Santa Ana, California, United States | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007) |
+| Anduril Industries | 2027 Software Engineer Intern | Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007) |
+| Anduril Industries | 2027 Systems Engineer Intern | Boston, Massachusetts, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Reston, Virginia, United States; Seattle, Washington, United States | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5257690007?gh_jid=5257690007) |
 | AppLovin | Platform Partnerships Intern | Palo Alto, CA | 2026-11-25 | [Apply](https://boards.greenhouse.io/applovin/jobs/4730428006?gh_jid=4730428006) |
 | Belvederetrading | Quantitative Trading Intern - Winter Quarter 2027 | Chicago, Illinois | 2026-11-25 | [Apply](https://jobs.lever.co/belvederetrading/8f06f221-8777-4a4d-b035-40882db5f4a0) |
 | Bosch Group | AI Research Intern – Time Series Foundation Models | Sunnyvale, California, United States | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161339309) |
@@ -235,10 +258,6 @@ dates and work eligibility vary.
 | Neuralink | Software Engineer Intern, Internal Apps | Austin, Texas, United States; South San Francisco, California, United States | 2026-11-25 | [Apply](https://boards.greenhouse.io/neuralink/jobs/6083322003?gh_jid=6083322003) |
 | Neuralink | Software Engineer Intern, Robotics | Austin, Texas, United States; South San Francisco, California, United States | 2026-11-25 | [Apply](https://boards.greenhouse.io/neuralink/jobs/5469305003?gh_jid=5469305003) |
 | Nuro | Software Engineer, AI Platform - Intern | Mountain View, California (HQ) | 2026-11-25 | [Apply](https://nuro.ai/careersitem?gh_jid=7351061) |
-| Nvidia | NVIDIA 2027 Internships: Autonomous Vehicles and Robotics | US, CA, Santa Clara | 2026-11-25 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496) |
-| Nvidia | NVIDIA 2027 Internships: Software Engineering | US, CA, Santa Clara | 2026-11-25 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) |
-| Nvidia | NVIDIA 2027 Internships: Systems Software Engineering | US, CA, Santa Clara | 2026-11-25 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492) |
-| Nvidia | NVIDIA Spring 2027 Internships: Developer and Performance Technology | US, CA, Santa Clara | 2026-11-25 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-Spring-2027-Internships--Developer-and-Performance-Technology_JR2023499) |
 | Palantir | Forward Deployed Software Engineer, Internship - France | New York, NY | 2026-11-25 | [Apply](https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f) |
 | Palantir | Forward Deployed Software Engineer, Internship - US Government | Honolulu, HI | 2026-11-25 | [Apply](https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e) |
 | Palantir | Forward Deployed Software Engineer, Internship - US Government | New York, NY | 2026-11-25 | [Apply](https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f) |
@@ -281,8 +300,8 @@ dates and work eligibility vary.
 | Ramp | Software Engineering Intern, Backend | New York, NY (HQ) | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04) |
 | Ramp | Software Engineering Intern, Frontend | New York, NY (HQ) | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74) |
 | Ramp | Software Engineering Intern, iOS | New York, NY (HQ) | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/ramp/b66be397-240b-41a6-9b05-493299b270a9) |
-| Rocket Lab Corporation | Ground Systems Engineering Intern Spring 2027 | Middle River, MD | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8042094003) |
 | Rocket Lab Corporation | Ground Systems Engineering Intern Spring 2027 | Stennis Space Center, MS | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8007204003) |
+| Rocket Lab Corporation | Ground Systems Engineering Intern Spring 2027 | Middle River, MD | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8042094003) |
 | Roku | Software Engineer Intern, AI Engineering | San Jose, California | 2026-11-25 | [Apply](https://www.weareroku.com/jobs/8258241?gh_jid=8258241) |
 | Samsara | Software Engineering Internship - San Francisco | San Francisco - SF9 | 2026-11-25 | [Apply](https://www.samsara.com/company/careers/roles/8358786?gh_jid=8358786) |
 | Schonfeld | 2027 Data Science Intern | New York, New York, United States | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8171692) |
@@ -298,7 +317,6 @@ dates and work eligibility vary.
 | ServiceNow | Security Software Engineer Intern | Kirkland, Washington, United States | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/ServiceNow/744000162827365) |
 | SingleStore | Software Engineer Intern- Engine-2027 | United States | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/singlestore/jobs/8154399) |
 | SingleStore | Software Engineer Intern- Helios- 2027 | United States | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/singlestore/jobs/8205514) |
-| SpaceXSI | Spring 2027 Software Engineering Internship/Co-op | Palo Alto, CA | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/xai/jobs/5252108007) |
 | Stripe | Master's Machine Learning Engineer, Intern | San Francisco, New York City, Seattle | 2026-11-25 | [Apply](https://stripe.com/jobs/search?gh_jid=8333074) |
 | TransMarket Group | DevOps/SRE Intern | Chicago, Illinois, United States | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/transmarketgroup/jobs/5151577007?gh_jid=5151577007) |
 | TransMarket Group | Quantitative Trader Intern | Chicago, Illinois, United States | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/transmarketgroup/jobs/5151569007?gh_jid=5151569007) |
@@ -310,6 +328,5 @@ dates and work eligibility vary.
 | Verkada | Security Software Engineering Intern 2027 | San Mateo, CA United States | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5213881007) |
 | Virtu Financial | 2027 Internship - Frontend Engineer (UI) | New York | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/8657500002) |
 | Virtu Financial | 2027 Internship - Software Engineer | Austin, TX; New York | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/virtu/jobs/8624410002) |
-| Western Digital | Spring 2027 Intern - Software Engineering | Irvine, CA, United States | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000162353069) |
 | ZipRecruiter | Software Engineer - Intern | Santa Monica, CA | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/ziprecruiter/jobs/8180455) |
 
