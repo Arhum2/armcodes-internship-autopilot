@@ -313,14 +313,6 @@
  },
  {
   "company": "Lyft",
-  "title": "Software Engineer Intern, Backend (Summer 2027 - SF)",
-  "location": "San Francisco, CA",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8767726002?gh_jid=8767726002",
-  "term": "Summer 2027",
-  "added": "2026-11-25"
- },
- {
-  "company": "Lyft",
   "title": "Software Engineer Intern, Backend (Summer 2027 - Toronto)",
   "location": "Toronto, Canada",
   "url": "https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002",
@@ -432,14 +424,6 @@
   "added": "2026-11-25"
  },
  {
-  "company": "Nuro",
-  "title": "Software Engineer, AI Platform - Intern",
-  "location": "Mountain View, California (HQ)",
-  "url": "https://nuro.ai/careersitem?gh_jid=7351061",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
   "company": "Pinterest",
   "title": "Machine Learning Intern 2027 (Toronto)",
   "location": "Toronto, ON, CA",
@@ -512,14 +496,6 @@
   "added": "2026-11-25"
  },
  {
-  "company": "Samsara",
-  "title": "Software Engineering Internship - San Francisco",
-  "location": "San Francisco - SF9",
-  "url": "https://www.samsara.com/company/careers/roles/8358786?gh_jid=8358786",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
   "company": "Scale AI",
   "title": "Machine Learning Research Intern (Summer 2027)",
   "location": "New York, NY; San Francisco, CA",
@@ -586,16 +562,16 @@
  {
   "company": "Stripe",
   "title": "Software Engineer, Intern (Summer)",
-  "location": "Toronto",
-  "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+  "location": "San Francisco, Seattle, New York City",
+  "url": "https://stripe.com/jobs/search?gh_jid=8128745",
   "term": "Summer 2027",
   "added": "2026-11-25"
  },
  {
   "company": "Stripe",
   "title": "Software Engineer, Intern (Summer)",
-  "location": "San Francisco, Seattle, New York City",
-  "url": "https://stripe.com/jobs/search?gh_jid=8128745",
+  "location": "Toronto",
+  "url": "https://stripe.com/jobs/search?gh_jid=8130805",
   "term": "Summer 2027",
   "added": "2026-11-25"
  },
@@ -676,14 +652,6 @@
   "title": "Quantitative Research Intern (BS/MS) - Summer 2027",
   "location": "Chicago, United States",
   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4907399101",
-  "term": "Summer 2027",
-  "added": "2026-11-25"
- },
- {
-  "company": "IMC",
-  "title": "Quantitative Trader Intern - Summer 2027",
-  "location": "Chicago, United States",
-  "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4823923101",
   "term": "Summer 2027",
   "added": "2026-11-25"
  },
@@ -913,6 +881,14 @@
  },
  {
   "company": "Lucid Motors",
+  "title": "Intern, IT Infrastructure, Summer 2027",
+  "location": "Newark, CA",
+  "url": "https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007",
+  "term": "Summer 2027",
+  "added": "2026-12-02"
+ },
+ {
+  "company": "Lucid Motors",
   "title": "Intern, Motor Control Software Development and Validation Engineer, Summer 2027",
   "location": "Newark, CA",
   "url": "https://lucidmotors.com/careers/search/5290947007?gh_jid=5290947007",
@@ -1002,6 +978,14 @@
  {
   "company": "Rocket Lab Corporation",
   "title": "Systems Engineering Intern Summer 2027",
+  "location": "Chantilly, VA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
+  "term": "Summer 2027",
+  "added": "2026-11-25"
+ },
+ {
+  "company": "Rocket Lab Corporation",
+  "title": "Systems Engineering Intern Summer 2027",
   "location": "Tucson, AZ",
   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
   "term": "Summer 2027",
@@ -1012,14 +996,6 @@
   "title": "Systems Engineering Intern Summer 2027",
   "location": "Pasadena, CA",
   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
-  "term": "Summer 2027",
-  "added": "2026-11-25"
- },
- {
-  "company": "Rocket Lab Corporation",
-  "title": "Systems Engineering Intern Summer 2027",
-  "location": "Chantilly, VA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
   "term": "Summer 2027",
   "added": "2026-11-25"
  },
@@ -1105,6 +1081,14 @@
  },
  {
   "company": "Bandwidth",
+  "title": "Data Platform Engineer Intern - Summer 2027",
+  "location": "Raleigh, NC",
+  "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8432223",
+  "term": "Summer 2027",
+  "added": "2026-12-02"
+ },
+ {
+  "company": "Bandwidth",
   "title": "Software Engineer Intern (Accounts) - Summer 2027",
   "location": "Raleigh, NC",
   "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8414448",
@@ -1168,6 +1152,30 @@
   "added": "2026-11-25"
  },
  {
+  "company": "GoFundMe",
+  "title": "Data Science Intern, Summer 2027",
+  "location": "San Francisco, CA",
+  "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380488",
+  "term": "Summer 2027",
+  "added": "2026-12-02"
+ },
+ {
+  "company": "Moloco",
+  "title": "Machine Learning Engineer Intern (2027 Summer U.S.)",
+  "location": "Menlo Park, California, United States; Seattle, Washington, United States",
+  "url": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
+  "term": "Summer 2027",
+  "added": "2026-12-02"
+ },
+ {
+  "company": "Moloco",
+  "title": "Software Engineer Intern (2027 Summer U.S.)",
+  "location": "Menlo Park, California, United States; Seattle, Washington, United States",
+  "url": "https://job-boards.greenhouse.io/moloco/jobs/8220100003",
+  "term": "Summer 2027",
+  "added": "2026-12-02"
+ },
+ {
   "company": "Riot Games",
   "title": "Data Engineering Intern - Summer 2027",
   "location": "Los Angeles, USA",
@@ -1202,7 +1210,7 @@
  {
   "company": "Tanium",
   "title": "Software Engineering Intern – Summer 2027",
-  "location": "Durham, NC (Hybrid); Emeryville, CA (Hybrid)",
+  "location": "Durham, NC (Hybrid); Walnut Creek, CA (Hybrid)",
   "url": "https://job-boards.greenhouse.io/tanium/jobs/8181017",
   "term": "Summer 2027",
   "added": "2026-11-25"
@@ -1468,22 +1476,6 @@
   "title": "Year at Palantir - Software Engineer, Internship",
   "location": "New York, NY",
   "url": "https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
-  "company": "Belvederetrading",
-  "title": "Quantitative Trading Intern - Summer 2027",
-  "location": "Chicago, Illinois",
-  "url": "https://jobs.lever.co/belvederetrading/cbde47db-c60b-4339-a8f4-a8e4f30505ab",
-  "term": "Summer 2027",
-  "added": "2026-11-25"
- },
- {
-  "company": "Belvederetrading",
-  "title": "Quantitative Trading Intern - Winter Quarter 2027",
-  "location": "Chicago, Illinois",
-  "url": "https://jobs.lever.co/belvederetrading/8f06f221-8777-4a4d-b035-40882db5f4a0",
   "term": "Other terms",
   "added": "2026-11-25"
  },
@@ -1769,6 +1761,14 @@
  },
  {
   "company": "Bosch Group",
+  "title": "Mandatory Internship UX/UI Design and Prototyping for Connected Products - Bosch eBike Systems",
+  "location": "Reutlingen, BW, DE",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164562040",
+  "term": "Other terms",
+  "added": "2026-12-02"
+ },
+ {
+  "company": "Bosch Group",
   "title": "Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools",
   "location": "Atlanta, GA, United States",
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164349935",
@@ -1908,14 +1908,6 @@
   "title": "Software Engineering Internships – Summer 2027",
   "location": "Universal City, CA, United States",
   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000161179529",
-  "term": "Summer 2027",
-  "added": "2026-11-25"
- },
- {
-  "company": "NBCUniversal",
-  "title": "Advertising & Partnerships: Data Science Internship – Summer 2027",
-  "location": "New York, NY, United States",
-  "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160689930",
   "term": "Summer 2027",
   "added": "2026-11-25"
  },
