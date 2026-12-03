@@ -1,18 +1,18 @@
 [
  {
   "company": "Affirm",
-  "title": "Software Engineer Intern (Summer 2027)",
+  "title": "Software Engineer Intern - Machine Learning (Summer 2027), Early Career",
+  "location": "San Francisco, California, United States",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
+  "term": "Summer 2027",
+  "added": "2026-12-03"
+ },
+ {
+  "company": "Affirm",
+  "title": "Software Engineer Intern (Summer 2027), Early Career",
   "location": "San Francisco, California, United States",
   "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
   "term": "Summer 2027",
-  "added": "2026-11-25"
- },
- {
-  "company": "Airbnb",
-  "title": "Software Engineering Intern (BS/MS)",
-  "location": "San Francisco, California",
-  "url": "https://careers.airbnb.com/positions/8360478?gh_jid=8360478",
-  "term": "Other terms",
   "added": "2026-11-25"
  },
  {
@@ -264,14 +264,6 @@
   "added": "2026-11-25"
  },
  {
-  "company": "Jump Trading",
-  "title": "Campus UI Software Engineer (Intern)",
-  "location": "Chicago",
-  "url": "https://www.jumptrading.com/hr/job?gh_jid=8003019",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
   "company": "Lyft",
   "title": "Data Engineer Intern (Summer 2027)",
   "location": "Toronto, Canada",
@@ -300,14 +292,6 @@
   "title": "Data Science Intern, Algorithms (Summer 2027 - Toronto)",
   "location": "Toronto, Canada",
   "url": "https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002",
-  "term": "Summer 2027",
-  "added": "2026-11-25"
- },
- {
-  "company": "Lyft",
-  "title": "Software Engineer Intern, Backend (Summer 2027 - Montreal)",
-  "location": "Montreal, Canada",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8796054002?gh_jid=8796054002",
   "term": "Summer 2027",
   "added": "2026-11-25"
  },
@@ -946,16 +930,16 @@
  {
   "company": "Rocket Lab Corporation",
   "title": "Ground Systems Engineering Intern Spring 2027",
-  "location": "Stennis Space Center, MS",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8007204003",
+  "location": "Middle River, MD",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042094003",
   "term": "Other terms",
   "added": "2026-11-25"
  },
  {
   "company": "Rocket Lab Corporation",
   "title": "Ground Systems Engineering Intern Spring 2027",
-  "location": "Middle River, MD",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042094003",
+  "location": "Stennis Space Center, MS",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8007204003",
   "term": "Other terms",
   "added": "2026-11-25"
  },
@@ -978,14 +962,6 @@
  {
   "company": "Rocket Lab Corporation",
   "title": "Systems Engineering Intern Summer 2027",
-  "location": "Chantilly, VA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
-  "term": "Summer 2027",
-  "added": "2026-11-25"
- },
- {
-  "company": "Rocket Lab Corporation",
-  "title": "Systems Engineering Intern Summer 2027",
   "location": "Tucson, AZ",
   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990270003",
   "term": "Summer 2027",
@@ -996,6 +972,14 @@
   "title": "Systems Engineering Intern Summer 2027",
   "location": "Pasadena, CA",
   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
+  "term": "Summer 2027",
+  "added": "2026-11-25"
+ },
+ {
+  "company": "Rocket Lab Corporation",
+  "title": "Systems Engineering Intern Summer 2027",
+  "location": "Chantilly, VA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
   "term": "Summer 2027",
   "added": "2026-11-25"
  },
@@ -1158,6 +1142,14 @@
   "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380488",
   "term": "Summer 2027",
   "added": "2026-12-02"
+ },
+ {
+  "company": "GoFundMe",
+  "title": "Machine Learning Engineer Intern, Summer 2027",
+  "location": "San Francisco, CA",
+  "url": "https://job-boards.greenhouse.io/gofundme/jobs/8438752",
+  "term": "Summer 2027",
+  "added": "2026-12-03"
  },
  {
   "company": "Moloco",
@@ -1761,6 +1753,14 @@
  },
  {
   "company": "Bosch Group",
+  "title": "AI Research Intern",
+  "location": "Pittsburgh, PA, United States",
+  "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164843655",
+  "term": "Other terms",
+  "added": "2026-12-03"
+ },
+ {
+  "company": "Bosch Group",
   "title": "Mandatory Internship UX/UI Design and Prototyping for Connected Products - Bosch eBike Systems",
   "location": "Reutlingen, BW, DE",
   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164562040",
@@ -1952,11 +1952,35 @@
   "added": "2026-11-25"
  },
  {
-  "company": "Intel",
-  "title": "AI Hardware Engineering Intern",
-  "location": "US California Santa Clara",
-  "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-Hardware-Engineering-Intern_JR0287533",
+  "company": "Nvidia",
+  "title": "NVIDIA 2027 Internships: Systems Software Engineering",
+  "location": "US, CA, Santa Clara",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492",
   "term": "Other terms",
-  "added": "2026-11-25"
+  "added": "2026-12-03"
+ },
+ {
+  "company": "Nvidia",
+  "title": "NVIDIA 2027 Internships: Autonomous Vehicles and Robotics",
+  "location": "US, CA, Santa Clara",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496",
+  "term": "Other terms",
+  "added": "2026-12-03"
+ },
+ {
+  "company": "Nvidia",
+  "title": "NVIDIA 2027 Internships: Software Engineering",
+  "location": "US, CA, Santa Clara",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495",
+  "term": "Other terms",
+  "added": "2026-12-03"
+ },
+ {
+  "company": "Nvidia",
+  "title": "NVIDIA Spring 2027 Internships: Developer and Performance Technology",
+  "location": "US, CA, Santa Clara",
+  "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-Spring-2027-Internships--Developer-and-Performance-Technology_JR2023499",
+  "term": "Other terms",
+  "added": "2026-12-03"
  }
 ]
