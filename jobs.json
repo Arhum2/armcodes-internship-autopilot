@@ -49,14 +49,6 @@
  },
  {
   "company": "Anduril Industries",
-  "title": "2027 Flight Software Engineer Intern",
-  "location": "Costa Mesa, California, United States",
-  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5239083007?gh_jid=5239083007",
-  "term": "Other terms",
-  "added": "2026-12-01"
- },
- {
-  "company": "Anduril Industries",
   "title": "2027 Machine Learning Engineer Intern",
   "location": "Santa Ana, California, United States",
   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007",
@@ -274,16 +266,16 @@
  {
   "company": "Lyft",
   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-  "location": "San Francisco, CA",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+  "location": "New York, NY",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
   "term": "Summer 2027",
   "added": "2026-11-25"
  },
  {
   "company": "Lyft",
   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-  "location": "New York, NY",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+  "location": "San Francisco, CA",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
   "term": "Summer 2027",
   "added": "2026-11-25"
  },
@@ -441,14 +433,6 @@
  },
  {
   "company": "Pinterest",
-  "title": "Software Engineer Intern 2027 (USA)",
-  "location": "San Francisco, CA, US; Remote, US",
-  "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7838577",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
-  "company": "Pinterest",
   "title": "UX Quantitative Research Intern (USA)",
   "location": "Remote, US; San Francisco, CA, US; Seattle, WA, US; New York, NY, US",
   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8140217",
@@ -530,14 +514,6 @@
  {
   "company": "Stripe",
   "title": "Master's Machine Learning Engineer, Intern",
-  "location": "San Francisco, New York City, Seattle",
-  "url": "https://stripe.com/jobs/search?gh_jid=8333074",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
-  "company": "Stripe",
-  "title": "Master's Machine Learning Engineer, Intern",
   "location": "Toronto",
   "url": "https://stripe.com/jobs/search?gh_jid=8333122",
   "term": "Other terms",
@@ -545,10 +521,10 @@
  },
  {
   "company": "Stripe",
-  "title": "Software Engineer, Intern (Summer)",
-  "location": "San Francisco, Seattle, New York City",
-  "url": "https://stripe.com/jobs/search?gh_jid=8128745",
-  "term": "Summer 2027",
+  "title": "Master's Machine Learning Engineer, Intern",
+  "location": "San Francisco, New York City, Seattle",
+  "url": "https://stripe.com/jobs/search?gh_jid=8333074",
+  "term": "Other terms",
   "added": "2026-11-25"
  },
  {
@@ -556,6 +532,14 @@
   "title": "Software Engineer, Intern (Summer)",
   "location": "Toronto",
   "url": "https://stripe.com/jobs/search?gh_jid=8130805",
+  "term": "Summer 2027",
+  "added": "2026-11-25"
+ },
+ {
+  "company": "Stripe",
+  "title": "Software Engineer, Intern (Summer)",
+  "location": "San Francisco, Seattle, New York City",
+  "url": "https://stripe.com/jobs/search?gh_jid=8128745",
   "term": "Summer 2027",
   "added": "2026-11-25"
  },
@@ -913,18 +897,10 @@
  },
  {
   "company": "Rocket Lab Corporation",
-  "title": "Flight Software Intern Summer 2027",
-  "location": "Littleton, CO",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7989722003",
-  "term": "Summer 2027",
-  "added": "2026-11-25"
- },
- {
-  "company": "Rocket Lab Corporation",
-  "title": "Fluid Systems Intern Summer 2027",
-  "location": "Long Beach, CA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7986794003",
-  "term": "Summer 2027",
+  "title": "Ground Systems Engineering Intern Spring 2027",
+  "location": "Stennis Space Center, MS",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8007204003",
+  "term": "Other terms",
   "added": "2026-11-25"
  },
  {
@@ -937,10 +913,10 @@
  },
  {
   "company": "Rocket Lab Corporation",
-  "title": "Ground Systems Engineering Intern Spring 2027",
-  "location": "Stennis Space Center, MS",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8007204003",
-  "term": "Other terms",
+  "title": "Ground Systems Engineering Intern Summer 2027",
+  "location": "Middle River, MD",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042092003",
+  "term": "Summer 2027",
   "added": "2026-11-25"
  },
  {
@@ -948,14 +924,6 @@
   "title": "Ground Systems Engineering Intern Summer 2027",
   "location": "Stennis Space Center, MS",
   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8007202003",
-  "term": "Summer 2027",
-  "added": "2026-11-25"
- },
- {
-  "company": "Rocket Lab Corporation",
-  "title": "Ground Systems Engineering Intern Summer 2027",
-  "location": "Middle River, MD",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8042092003",
   "term": "Summer 2027",
   "added": "2026-11-25"
  },
@@ -970,16 +938,16 @@
  {
   "company": "Rocket Lab Corporation",
   "title": "Systems Engineering Intern Summer 2027",
-  "location": "Pasadena, CA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
+  "location": "Chantilly, VA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
   "term": "Summer 2027",
   "added": "2026-11-25"
  },
  {
   "company": "Rocket Lab Corporation",
   "title": "Systems Engineering Intern Summer 2027",
-  "location": "Chantilly, VA",
-  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990272003",
+  "location": "Pasadena, CA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7990138003",
   "term": "Summer 2027",
   "added": "2026-11-25"
  },
@@ -1152,6 +1120,14 @@
   "added": "2026-12-03"
  },
  {
+  "company": "GoFundMe",
+  "title": "Software Engineer Intern, Summer 2027",
+  "location": "San Francisco, CA",
+  "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380406",
+  "term": "Summer 2027",
+  "added": "2026-12-04"
+ },
+ {
   "company": "Moloco",
   "title": "Machine Learning Engineer Intern (2027 Summer U.S.)",
   "location": "Menlo Park, California, United States; Seattle, Washington, United States",
@@ -1173,14 +1149,6 @@
   "location": "Los Angeles, USA",
   "url": "https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716",
   "term": "Summer 2027",
-  "added": "2026-11-25"
- },
- {
-  "company": "Roku",
-  "title": "Software Engineer Intern, AI Engineering",
-  "location": "San Jose, California",
-  "url": "https://www.weareroku.com/jobs/8258241?gh_jid=8258241",
-  "term": "Other terms",
   "added": "2026-11-25"
  },
  {
@@ -1592,6 +1560,14 @@
   "added": "2026-11-26"
  },
  {
+  "company": "Sonatype",
+  "title": "Software Engineer Intern - 2027 Summer",
+  "location": "Atlanta, GA - Hybrid",
+  "url": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb",
+  "term": "Summer 2027",
+  "added": "2026-12-04"
+ },
+ {
   "company": "Benchling",
   "title": "Software Engineer, Intern (Summer 2027)",
   "location": "San Francisco, CA",
@@ -1816,78 +1792,6 @@
   "added": "2026-11-25"
  },
  {
-  "company": "ServiceNow",
-  "title": "Security Software Engineer Intern",
-  "location": "Kirkland, Washington, United States",
-  "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162827365",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
-  "company": "ServiceNow",
-  "title": "AI Identity Intern",
-  "location": "Kirkland, Washington, United States",
-  "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161594249",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
-  "company": "ServiceNow",
-  "title": "Security Engineer Intern",
-  "location": "Kirkland, Washington, United States",
-  "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161592679",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
-  "company": "ServiceNow",
-  "title": "AI Security Engineer Intern",
-  "location": "San Diego, California, United States",
-  "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161548289",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
-  "company": "ServiceNow",
-  "title": "Assoc Security Engineering & Automation Intern",
-  "location": "Santa Clara, CALIFORNIA, United States",
-  "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161209810",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
-  "company": "ServiceNow",
-  "title": "Assoc AI Engineering (Cloud Security Automation) Intern",
-  "location": "Santa Clara, CALIFORNIA, United States",
-  "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161209600",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
-  "company": "ServiceNow",
-  "title": "Assoc Information Security Engineer Intern",
-  "location": "San Diego, CALIFORNIA, United States",
-  "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161204235",
-  "term": "Other terms",
-  "added": "2026-11-25"
- },
- {
-  "company": "ServiceNow",
-  "title": "AI Engineering - Assoc Software Engineer Internships - Summer 2027 (Bachelors)",
-  "location": "Santa Clara, CALIFORNIA, United States",
-  "url": "https://jobs.smartrecruiters.com/ServiceNow/744000155345889",
-  "term": "Summer 2027",
-  "added": "2026-11-25"
- },
- {
-  "company": "ServiceNow",
-  "title": "AI Engineering - Software Engineer Internships - Summer 2027 (Masters)",
-  "location": "Santa Clara, CALIFORNIA, United States",
-  "url": "https://jobs.smartrecruiters.com/ServiceNow/744000155345689",
-  "term": "Summer 2027",
-  "added": "2026-11-25"
- },
- {
   "company": "Western Digital",
   "title": "Summer 2027 Intern - Software Engineering",
   "location": "San Jose, CA, United States",
@@ -1982,5 +1886,285 @@
   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-Spring-2027-Internships--Developer-and-Performance-Technology_JR2023499",
   "term": "Other terms",
   "added": "2026-12-03"
+ },
+ {
+  "company": "Intel",
+  "title": "AI Hardware Engineering Intern",
+  "location": "US California Santa Clara",
+  "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-Hardware-Engineering-Intern_JR0287533",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Intel",
+  "title": "Automation and ServiceNow - Intern",
+  "location": "US Arizona Phoenix",
+  "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Automation-and-ServiceNow---Intern_JR0286938",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Intel",
+  "title": "Intern – Software Asset Management Analyst",
+  "location": "Costa Rica, San Jose",
+  "url": "https://intel.wd1.myworkdayjobs.com/External/job/Costa-Rica-San-Jose/Intern---Software-Asset-Management-Analyst_JR0289430",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Paypal",
+  "title": "Data Scientist Intern - Summer 2027",
+  "location": "San Jose, California, United States of America",
+  "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Data-Scientist-Intern---Summer-2027_R0138582",
+  "term": "Summer 2027",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Paypal",
+  "title": "Mobile Engineer Intern - Summer 2027",
+  "location": "San Jose California United States of America",
+  "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Mobile-Engineer-Intern---Summer-2027_R0138583",
+  "term": "Summer 2027",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Paypal",
+  "title": "Software Engineer Intern - Summer 2027",
+  "location": "San Jose California United States of America",
+  "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Software-Engineer-Intern---Summer-2027_R0138586",
+  "term": "Summer 2027",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Paypal",
+  "title": "Machine Learning Engineer Intern - Summer 2027",
+  "location": "San Jose, California, United States of America",
+  "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581",
+  "term": "Summer 2027",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Micron",
+  "title": "Intern - IT Software Engineer",
+  "location": "Boise, ID - Main Site",
+  "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---IT-Software-Engineer_JR113941",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Analogdevices",
+  "title": "Information Technology Intern",
+  "location": "US MA Wilmington",
+  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Information-Technology-Intern_R269552",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Analogdevices",
+  "title": "Embedded Software Engineer Intern",
+  "location": "US MA Wilmington",
+  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Embedded-Software-Engineer-Intern_R266132",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Analogdevices",
+  "title": "Software Tools Engineering Intern",
+  "location": "United Kingdom, Edinburgh, SC, Freer",
+  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Software-Tools-Engineering-Intern_R267128",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Analogdevices",
+  "title": "Embedded Software Engineer Intern",
+  "location": "US, TX, Austin, Plaza on the Lake",
+  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-TX-Austin-Plaza-on-the-Lake/Embedded-Software-Engineer-Intern_R269548",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Analogdevices",
+  "title": "Embedded Systems Co-Op",
+  "location": "US, MA, Boston",
+  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Embedded-Systems-Co-Op_R267689",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Analogdevices",
+  "title": "Machine Learning for Computational Sensing Research Intern",
+  "location": "US, MA, Boston",
+  "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Machine-Learning-for-Computational-Sensing-Research-Intern_R268371",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Marvell",
+  "title": "Applied AI/ML Research Scientist Intern, MS - Summer 2027",
+  "location": "Santa Clara, CA",
+  "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847-1",
+  "term": "Summer 2027",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Kla",
+  "title": "Firmware Intern",
+  "location": "Milpitas, CA",
+  "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Firmware-Intern_2642154-1",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Kla",
+  "title": "Software Engineering Intern",
+  "location": "Milpitas, CA",
+  "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern_2641572-1",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Kla",
+  "title": "Software Engineer Intern",
+  "location": "Milpitas, CA",
+  "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineer-Intern_2642721-1",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Kla",
+  "title": "Machine Learning Engineer Intern",
+  "location": "Milpitas, CA",
+  "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-Intern_2641562-1",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Kla",
+  "title": "Optical Systems Engineering Intern",
+  "location": "Milpitas, CA",
+  "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Optical-Systems-Student-Engineer_2641844-1",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Kla",
+  "title": "Software Applications Engineering Intern",
+  "location": "Milpitas, CA",
+  "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337-1",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Kla",
+  "title": "Software Application Engineer Intern",
+  "location": "Austin TX",
+  "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Application-Engineer-Intern_2643260-1",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Kla",
+  "title": "Software Quality Engineering Intern",
+  "location": "Milpitas, CA",
+  "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Kla",
+  "title": "Software Engineering Intern (C++, Unix)",
+  "location": "Milpitas, CA",
+  "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325-1",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Kla",
+  "title": "Software Engineer (AI/ML) Intern",
+  "location": "Austin TX",
+  "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125-1",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Kla",
+  "title": "Internship: Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and Bonding-Induced Overlay",
+  "location": "Ann Arbor, MI",
+  "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-2",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Kla",
+  "title": "Mechatronics/Systems Engineering Internship",
+  "location": "Milpitas, CA",
+  "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Mechatronics-Systems-Engineering-Internship_2641532-1",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Kla",
+  "title": "Algorithm Engineering Intern (AI, Computer Vision & Software Engineering)",
+  "location": "Milpitas, CA",
+  "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-2",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Kla",
+  "title": "Software Engineering Intern – AI/ML for Diagnostics & Calibration",
+  "location": "Milpitas, CA",
+  "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern---AI-ML-for-Diagnostics---Calibration_2642129-1",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Kla",
+  "title": "Internship: Uncertainty Quantification and Risk Analysis for CFD Models",
+  "location": "Ann Arbor, MI",
+  "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Internship--Uncertainty-Quantification-and-Risk-Analysis-for-CFD-Models_2642806",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Cadence",
+  "title": "Graduate Student Intern - Software Engineering",
+  "location": "AUSTIN",
+  "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/AUSTIN/Graduate-Student-Intern---Software-Engineering_R56405-2",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Cadence",
+  "title": "CST Application Engineer Intern - Physical Systems",
+  "location": "SAN JOSE",
+  "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/CST-Application-Engineer-Intern---Physical-Systems_R56702-2",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Cadence",
+  "title": "CST Application Engineer Intern - Systems ATX",
+  "location": "SAN JOSE",
+  "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/CST-Application-Engineer-Intern---Systems-ATX_R56800-3",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Cadence",
+  "title": "Software Engineering Intern - Circuit Simulation infrastructure",
+  "location": "SAN JOSE",
+  "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254-1",
+  "term": "Other terms",
+  "added": "2026-12-04"
+ },
+ {
+  "company": "Cadence",
+  "title": "Software Engineering Intern - Circuit Simulation",
+  "location": "AUSTIN",
+  "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251-1",
+  "term": "Other terms",
+  "added": "2026-12-04"
  }
 ]
