@@ -220,8 +220,6 @@ dates and work eligibility vary.
 | Exa | Software Engineer, Intern | San Francisco, California | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/exa/a9e01521-66f1-481b-89da-ec01d4620f16) |
 | Figma | Data Engineer Intern (2027) | San Francisco, CA • New York, NY | 2026-11-25 | [Apply](https://boards.greenhouse.io/figma/jobs/6178851004?gh_jid=6178851004) |
 | Hex | AI Engineer Intern | San Francisco | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/hex/f2562cd7-abf2-434b-85ff-0a5016fbf0d6) |
-| Intel | Automation and ServiceNow - Intern | US Arizona Phoenix | 2026-12-04 | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Automation-and-ServiceNow---Intern_JR0286938) |
-| Intel | Intern – Software Asset Management Analyst | Costa Rica, San Jose | 2026-12-04 | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Costa-Rica-San-Jose/Intern---Software-Asset-Management-Analyst_JR0289430) |
 | Jump Trading | Campus AI Research Engineer (Intern) | Chicago; New York | 2026-11-25 | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8052281) |
 | Jump Trading | Campus AI Research Engineer - Deep Learning (Intern) | Chicago; New York | 2026-11-25 | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8052338) |
 | Jump Trading | Campus AI Research Engineer – Research Automation (Intern) | Chicago; New York | 2026-11-25 | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8052351) |
@@ -248,11 +246,6 @@ dates and work eligibility vary.
 | Neuralink | Software Engineer Intern, Infrastructure | South San Francisco, California, United States | 2026-11-25 | [Apply](https://boards.greenhouse.io/neuralink/jobs/5469298003?gh_jid=5469298003) |
 | Neuralink | Software Engineer Intern, Internal Apps | Austin, Texas, United States; South San Francisco, California, United States | 2026-11-25 | [Apply](https://boards.greenhouse.io/neuralink/jobs/6083322003?gh_jid=6083322003) |
 | Neuralink | Software Engineer Intern, Robotics | Austin, Texas, United States; South San Francisco, California, United States | 2026-11-25 | [Apply](https://boards.greenhouse.io/neuralink/jobs/5469305003?gh_jid=5469305003) |
-| Nvidia | Business Operations Innovation Intern, Software and Services Operations – 2027 | US, CA, Santa Clara | 2026-12-05 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Business-Operations-Innovation-Intern--Software-and-Services-Operations---2027_JR2029794) |
-| Nvidia | NVIDIA 2027 Internships: Autonomous Vehicles and Robotics | US, CA, Santa Clara | 2026-12-05 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496) |
-| Nvidia | NVIDIA 2027 Internships: Software Engineering | US, CA, Santa Clara | 2026-12-05 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) |
-| Nvidia | NVIDIA 2027 Internships: Systems Software Engineering | US, CA, Santa Clara | 2026-12-05 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492) |
-| Nvidia | NVIDIA Spring 2027 Internships: Developer and Performance Technology | US, CA, Santa Clara | 2026-12-05 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-Spring-2027-Internships--Developer-and-Performance-Technology_JR2023499) |
 | Palantir | Forward Deployed Software Engineer, Internship - France | New York, NY | 2026-11-25 | [Apply](https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f) |
 | Palantir | Forward Deployed Software Engineer, Internship - US Government | Honolulu, HI | 2026-11-25 | [Apply](https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e) |
 | Palantir | Forward Deployed Software Engineer, Internship - US Government | New York, NY | 2026-11-25 | [Apply](https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f) |
