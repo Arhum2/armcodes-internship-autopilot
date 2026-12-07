@@ -73,6 +73,7 @@ dates and work eligibility vary.
 
 | Company | Role | Location | Added | Apply |
 | --- | --- | --- | --- | --- |
+| Ciena | AI/ML Layout Engineering Intern (Winter 2027) | Ottawa | 2026-12-07 | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/AI-ML-Layout-Engineering-Intern--Winter-2027-_R032102) |
 | Cohere | Machine Learning Intern/Co-op (Winter 2027) | Canada / Europe / United States / United Kingdom | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/cohere/36d1f52f-8270-4652-adf5-5303a0ff341b) |
 | Anduril Industries | Winter 2027 Software Engineer Co-op | Quincy, Massachusetts, United States | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007) |
 | Anduril Industries | Winter 2027 Systems Engineer Co-op | Quincy, Massachusetts, United States | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5236599007?gh_jid=5236599007) |
@@ -80,6 +81,7 @@ dates and work eligibility vary.
 | Astranis | Embedded Software Developer, Network/Payload Intern (Winter 2027) | San Francisco | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704571006) |
 | Astranis | Flight Software Intern (Winter 2027) | San Francisco | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4704595006) |
 | Astranis | Software Defined Radio Hardware Intern (Winter 2027) | San Francisco | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4716087006) |
+| Ciena | Software Engineer (Security) - Intern (Winter 2027) | Atlanta | 2026-12-07 | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/Software-Engineer--Security----Intern--Winter-2027-_R031926) |
 | Faire | Applied AI/ML Scientist, Intern - Winter 2027 | San Francisco, CA | 2026-11-25 | [Apply](https://boards.greenhouse.io/faire/jobs/8870975002?gh_jid=8870975002) |
 | Twitch | Undergrad Software Engineering Intern (Grad Year: Winter 2027) | San Francisco, CA | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8886605002) |
 
@@ -118,6 +120,7 @@ dates and work eligibility vary.
 | Bosch Group | Creative Intern - AI + Automation - Summer 2027 - Diablo Tools | Atlanta, GA, United States | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164346496) |
 | Bosch Group | Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools | Atlanta, GA, United States | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164349935) |
 | Bosch Group | Video Production Intern - AI & Automation - Summer 2027 - Diablo Tools | Atlanta, GA, United States | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164350259) |
+| Ciena | WaveLogic Software Intern (Summer 2027) | Atlanta | 2026-12-07 | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/WaveLogic-Software-Intern--Summer-2027-_R031695) |
 | DoorDash USA | Machine Learning Intern (Masters) - Summer 2027 | San Francisco, CA; Sunnyvale, CA ; New York City, NY; Seattle, WA | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8204111) |
 | DoorDash USA | Software Engineer, Intern (Summer 2027) - US | New York, NY; San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8171041) |
 | DoorDash USA | Software Engineer, Intern - Labs (Summer 2027) | San Francisco, CA; Sunnyvale, CA | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8263774) |
@@ -144,8 +147,17 @@ dates and work eligibility vary.
 | Lucid Motors | Product Security Engineering Intern, Summer 2027 | Newark, CA | 2026-11-25 | [Apply](https://lucidmotors.com/careers/search/5290941007?gh_jid=5290941007) |
 | Lyft | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | New York, NY | 2026-11-25 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) |
 | Lyft | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | San Francisco, CA | 2026-11-25 | [Apply](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) |
+| Marvell | Applied AI/ML Research Scientist Intern, MS - Summer 2027 | Santa Clara, CA | 2026-12-07 | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847-1) |
 | Moloco | Machine Learning Engineer Intern (2027 Summer U.S.) | Menlo Park, California, United States; Seattle, Washington, United States | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220103003) |
 | Moloco | Software Engineer Intern (2027 Summer U.S.) | Menlo Park, California, United States; Seattle, Washington, United States | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220100003) |
+| Motorolasolutions | Data Scientist Intern (Summer 2027 Internship Program) | Schaumburg, IL | 2026-12-07 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024) |
+| Motorolasolutions | Presales Systems Engineer - Summer 2027 Internship | Allen, TX (TX139), More... | 2026-12-07 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Presales-Systems-Engineer---Summer-2027-Internship_R69875) |
+| Motorolasolutions | Presales Systems Engineer - Summer 2027 Internship | Brentwood, TN, More... | 2026-12-07 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Brentwood-TN/Presales-Systems-Engineer---Summer-2027_R70006) |
+| Motorolasolutions | Presales Systems Engineer Intern (Summer 2027 Internship) | San Diego, CA, More... | 2026-12-07 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/San-Diego-CA/Presales-Systems-Engineer-Intern--Summer-2027-Internship-_R71130) |
+| Motorolasolutions | Software Engineer Intern - Summer 2027 | Greater Chicago Area | 2026-12-07 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Greater-Chicago-Area/Software-Engineer-Intern---Summer-2027_R68679) |
+| Motorolasolutions | Software System Technologist Intern (Summer 2027 Internship) | Allen, TX (TX139) | 2026-12-07 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Software-System-Technologist-Intern--Summer-2027-Internship-_R70511) |
+| Motorolasolutions | Software System Technologist Intern (Summer 2027 Internship) | Chicago, IL | 2026-12-07 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70839) |
+| Motorolasolutions | Systems Integration Engineering Intern (Summer 2027) | Greater Chicago Area | 2026-12-07 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Greater-Chicago-Area/Systems-Integration-Engineering-Intern--Summer-2027-_R68894) |
 | NBCUniversal | NBC Telemundo CT Multiplatform Creative Services Intern - Summer 2027 | Hartford, Connecticut, United States | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/NBCUniversal3/744000162316389) |
 | Notion | Software Engineer Intern (Summer 2027) | San Francisco, California / New York, New York | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c) |
 | Notion | Software Engineering Intern, Frontend (Summer 2027) | New York, New York / San Francisco, California | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413) |
@@ -155,11 +167,11 @@ dates and work eligibility vary.
 | Riot Games | Data Engineering Intern - Summer 2027 | Los Angeles, USA | 2026-11-25 | [Apply](https://www.riotgames.com/en/work-with-us/job/8356716?gh_jid=8356716) |
 | Robinhood | Corporate Systems Intern (Summer 2027) | Menlo Park, CA | 2026-12-01 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411) |
 | Robinhood | Software Engineering Intern, iOS (Summer 2027) | Menlo Park, CA | 2026-12-01 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) |
-| Rocket Lab Corporation | Ground Systems Engineering Intern Summer 2027 | Middle River, MD | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8042092003) |
 | Rocket Lab Corporation | Ground Systems Engineering Intern Summer 2027 | Stennis Space Center, MS | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8007202003) |
-| Rocket Lab Corporation | Systems Engineering Intern Summer 2027 | Tucson, AZ | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990270003) |
+| Rocket Lab Corporation | Ground Systems Engineering Intern Summer 2027 | Middle River, MD | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8042092003) |
 | Rocket Lab Corporation | Systems Engineering Intern Summer 2027 | Pasadena, CA | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990138003) |
 | Rocket Lab Corporation | Systems Engineering Intern Summer 2027 | Chantilly, VA | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990272003) |
+| Rocket Lab Corporation | Systems Engineering Intern Summer 2027 | Tucson, AZ | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7990270003) |
 | Scale AI | Machine Learning Research Intern (Summer 2027) | New York, NY; San Francisco, CA | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4735665005) |
 | Scale AI | Software Engineering Intern (Summer 2027) | San Francisco, CA | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/scaleai/jobs/4730845005) |
 | Sierra | Software Engineer Intern, Agent (Summer 2027) | San Francisco, CA / New York, NY | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e) |
@@ -188,12 +200,20 @@ dates and work eligibility vary.
 
 | Company | Role | Location | Added | Apply |
 | --- | --- | --- | --- | --- |
+| Ciena | Automation Engineer - Global Technical Support Intern | Ottawa | 2026-12-07 | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Automation-engineer---Global-Technical-Support-Intern_R032186) |
+| Ciena | Stagiaire en développement logiciel - Software developer Intern/Co-op | Quebec | 2026-12-07 | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046) |
 | Databricks | Software Engineering Intern (2027) | Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada | 2026-11-25 | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002) |
 | Pinterest | Machine Learning Intern 2027 (Toronto) | Toronto, ON, CA | 2026-11-25 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138080) |
 | Pinterest | Software Engineering Intern 2027 (Toronto) | Toronto, ON, CA | 2026-11-25 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138039) |
 | Stripe | Master's Machine Learning Engineer, Intern | Toronto | 2026-11-25 | [Apply](https://stripe.com/jobs/search?gh_jid=8333122) |
 | Tower Research Capital | Stagiaire en machine learning / Machine Learning Intern | Montreal | 2026-11-25 | [Apply](https://www.tower-research.com/open-positions/?gh_jid=7077280) |
 | Amperity | Intern - Software Development Engineer | Seattle, WA | 2026-11-25 | [Apply](https://amperity.com/careers?gh_jid=8393990#openpositions) |
+| Analogdevices | Embedded Software Engineer Intern | US MA Wilmington | 2026-12-07 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Embedded-Software-Engineer-Intern_R266132) |
+| Analogdevices | Embedded Software Engineer Intern | US, TX, Austin, Plaza on the Lake | 2026-12-07 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-TX-Austin-Plaza-on-the-Lake/Embedded-Software-Engineer-Intern_R269548) |
+| Analogdevices | Embedded Systems Co-Op | US, MA, Boston | 2026-12-07 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Embedded-Systems-Co-Op_R267689) |
+| Analogdevices | Information Technology Intern | US MA Wilmington | 2026-12-07 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Information-Technology-Intern_R269552) |
+| Analogdevices | Machine Learning for Computational Sensing Research Intern | US, MA, Boston | 2026-12-07 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Machine-Learning-for-Computational-Sensing-Research-Intern_R268371) |
+| Analogdevices | Software Tools Engineering Intern | United Kingdom, Edinburgh, SC, Freer | 2026-12-07 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Software-Tools-Engineering-Intern_R267128) |
 | Anduril Industries | 2027 Business Systems Engineer Intern | Costa Mesa, California, United States | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5300647007?gh_jid=5300647007) |
 | Anduril Industries | 2027 Business Systems Engineer Intern - AES | Costa Mesa, California, United States | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007) |
 | Anduril Industries | 2027 Engineering Systems Intern | Costa Mesa, California, United States | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5302147007?gh_jid=5302147007) |
@@ -207,6 +227,11 @@ dates and work eligibility vary.
 | Bosch Group | Internship in AI-Driven Innovation Management | Leinfelden-Echterdingen, BW, DE | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163456519) |
 | Bosch Group | Mandatory Internship UX/UI Design and Prototyping for Connected Products - Bosch eBike Systems | Reutlingen, BW, DE | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164562040) |
 | Braze | Intern, Software Engineering | New York City | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/braze/jobs/8301086) |
+| Cadence | CST Application Engineer Intern - Physical Systems | SAN JOSE | 2026-12-07 | [Apply](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/CST-Application-Engineer-Intern---Physical-Systems_R56702-2) |
+| Cadence | CST Application Engineer Intern - Systems ATX | SAN JOSE | 2026-12-07 | [Apply](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/CST-Application-Engineer-Intern---Systems-ATX_R56800-3) |
+| Cadence | Software Engineering Intern - Circuit Simulation | AUSTIN | 2026-12-07 | [Apply](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251-1) |
+| Cadence | Software Engineering Intern - Circuit Simulation infrastructure | SAN JOSE | 2026-12-07 | [Apply](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/Software-Engineering-Intern---Circuit-Simulation-infrastructure_R57254-1) |
+| Ciena | WaveLogic Software Intern Spring 2027 | Atlanta | 2026-12-07 | [Apply](https://ciena.wd5.myworkdayjobs.com/Careers/job/Atlanta/WaveLogic-Software-Intern-Spring-2027_R031692) |
 | Coinbase | Forward Deployed Engineer Intern (HR Technology) | Hybrid - New York, NY | 2026-11-25 | [Apply](https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510) |
 | Coinbase | Machine Learning Engineer Intern | Hybrid - San Francisco, CA | 2026-11-25 | [Apply](https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441) |
 | Coinbase | Security Engineer Intern | Hybrid - New York, NY | 2026-11-26 | [Apply](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) |
@@ -220,13 +245,32 @@ dates and work eligibility vary.
 | Exa | Software Engineer, Intern | San Francisco, California | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/exa/a9e01521-66f1-481b-89da-ec01d4620f16) |
 | Figma | Data Engineer Intern (2027) | San Francisco, CA • New York, NY | 2026-11-25 | [Apply](https://boards.greenhouse.io/figma/jobs/6178851004?gh_jid=6178851004) |
 | Hex | AI Engineer Intern | San Francisco | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/hex/f2562cd7-abf2-434b-85ff-0a5016fbf0d6) |
+| Hp | Personal Systems Engineering Internship | Spring, Texas, United States of America | 2026-12-07 | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Spring-Texas-United-States-of-America/Personal-Systems-Engineering-Internship_3171404-1) |
+| Hp | Software and Engineering Intern Roles - Imaging and Print | Corvallis, Oregon, United States of America | 2026-12-07 | [Apply](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1) |
+| Intel | AI and GPU Research Undergraduate Intern | US California Santa Clara | 2026-12-07 | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-and-GPU-Research-Undergraduate-Intern_JR0289744) |
+| Intel | Automation and ServiceNow - Intern | US Arizona Phoenix | 2026-12-07 | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Automation-and-ServiceNow---Intern_JR0286938) |
+| Intel | Graduate AI and GPU Research Intern | US California Santa Clara | 2026-12-07 | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/Graduate-AI-and-GPU-Research-Intern_JR0289746) |
+| Intel | Intern – Software Asset Management Analyst | Costa Rica, San Jose | 2026-12-07 | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/Costa-Rica-San-Jose/Intern---Software-Asset-Management-Analyst_JR0289430) |
 | Jump Trading | Campus AI Research Engineer (Intern) | Chicago; New York | 2026-11-25 | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8052281) |
 | Jump Trading | Campus AI Research Engineer - Deep Learning (Intern) | Chicago; New York | 2026-11-25 | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8052338) |
 | Jump Trading | Campus AI Research Engineer – Research Automation (Intern) | Chicago; New York | 2026-11-25 | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8052351) |
 | Jump Trading | Campus Data Engineer (Intern) | Chicago | 2026-11-25 | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8002998) |
-| Jump Trading | Campus Quantitative Researcher, UG/MS (Intern) | Chicago; New York | 2026-11-25 | [Apply](https://www.jumptrading.com/hr/job?gh_jid=7982648) |
-| Jump Trading | Campus Quantitative Trader (Intern) | Chicago; New York | 2026-11-25 | [Apply](https://www.jumptrading.com/hr/job?gh_jid=7848371) |
 | Jump Trading | Campus Systems Engineer (Intern) | Chicago | 2026-11-25 | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8007788) |
+| Kla | AI/ML Engineering Intern – Model Evaluation, Scalability & Agentic AI | Milpitas, CA | 2026-12-07 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389-1) |
+| Kla | Algorithm Engineering Intern (AI, Computer Vision & Software Engineering) | Milpitas, CA | 2026-12-07 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Algorithm-Engineering-Intern--AI--Computer-Vision---Software-Engineering-_2641392-2) |
+| Kla | Internship: Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and Bonding-Induced Overlay | Ann Arbor, MI | 2026-12-07 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-2) |
+| Kla | Internship: Uncertainty Quantification and Risk Analysis for CFD Models | Ann Arbor, MI | 2026-12-07 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Internship--Uncertainty-Quantification-and-Risk-Analysis-for-CFD-Models_2642806) |
+| Kla | Machine Learning Engineer Intern | Milpitas, CA | 2026-12-07 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Product-Development-Engineering-Intern_2641562-1) |
+| Kla | Mechatronics/Systems Engineering Internship | Milpitas, CA | 2026-12-07 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Mechatronics-Systems-Engineering-Internship_2641532-1) |
+| Kla | Optical Systems Engineering Intern | Milpitas, CA | 2026-12-07 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Optical-Systems-Student-Engineer_2641844-1) |
+| Kla | Software Application Engineer Intern | Austin TX | 2026-12-07 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Application-Engineer-Intern_2643260-1) |
+| Kla | Software Applications Engineering Intern | Milpitas, CA | 2026-12-07 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Applications-Engineering-Intern_2642337-1) |
+| Kla | Software Engineer (AI/ML) Intern | Austin TX | 2026-12-07 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Engineer--AI-ML--Intern_2642125-1) |
+| Kla | Software Engineer Intern | Milpitas, CA | 2026-12-07 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineer-Intern_2642721-1) |
+| Kla | Software Engineering Intern | Milpitas, CA | 2026-12-07 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern_2641572-1) |
+| Kla | Software Engineering Intern (C++, Unix) | Milpitas, CA | 2026-12-07 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Engineering-Intern--C----Unix-_2641325-1) |
+| Kla | Software Quality Engineering Intern | Milpitas, CA | 2026-12-07 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-2) |
+| Kla | Systems Engineering Intern | Milpitas, CA | 2026-12-07 | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Systems-Engineering-Intern_2643782-2) |
 | Leland | AI Education Intern | Leland HQ - Lehi, UT | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/leland/94347c0b-273b-4c17-9987-563912629633) |
 | Matchgroup | Android Engineer Intern | Los Angeles, California | 2026-11-25 | [Apply](https://jobs.lever.co/matchgroup/f0e29495-4dd2-4bc5-9ceb-31d36f0b5a9d) |
 | Matchgroup | Backend Engineer Intern | Palo Alto, California / Los Angeles, California | 2026-11-25 | [Apply](https://jobs.lever.co/matchgroup/54a814d1-9a73-43d7-a266-c933ffd99ce3) |
@@ -238,6 +282,7 @@ dates and work eligibility vary.
 | Modal | ML Research Intern | New York / San Francisco | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/modal/38888294-6bc7-4dab-b072-6d0f0c2ed79a) |
 | MongoDB | 2027 - AI and People Transformation Intern, NYC | New York City | 2026-11-25 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8346138) |
 | MongoDB | 2027 - Software Engineering Intern, AMER | Austin; New York City; San Francisco | 2026-11-25 | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8209134) |
+| Motorolasolutions | North America (NA) Systems Engineering Operations Internship - 2027 | Chicago, IL, More... | 2026-12-07 | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/North-America--NA--Systems-Engineering-Operations-Internship----2027_R70657) |
 | Neuralink | Embedded Software Engineer Intern, Implant Embedded Systems | Austin, Texas, United States; South San Francisco, California, United States | 2026-11-25 | [Apply](https://boards.greenhouse.io/neuralink/jobs/6283663003?gh_jid=6283663003) |
 | Neuralink | Firmware Engineer Intern, Robotics and Surgery Engineering | South San Francisco, California, United States | 2026-11-25 | [Apply](https://boards.greenhouse.io/neuralink/jobs/6648992003?gh_jid=6648992003) |
 | Neuralink | Machine Learning Engineer Intern | Austin, Texas, United States; South San Francisco, California, United States | 2026-11-25 | [Apply](https://boards.greenhouse.io/neuralink/jobs/6594261003?gh_jid=6594261003) |
@@ -246,6 +291,11 @@ dates and work eligibility vary.
 | Neuralink | Software Engineer Intern, Infrastructure | South San Francisco, California, United States | 2026-11-25 | [Apply](https://boards.greenhouse.io/neuralink/jobs/5469298003?gh_jid=5469298003) |
 | Neuralink | Software Engineer Intern, Internal Apps | Austin, Texas, United States; South San Francisco, California, United States | 2026-11-25 | [Apply](https://boards.greenhouse.io/neuralink/jobs/6083322003?gh_jid=6083322003) |
 | Neuralink | Software Engineer Intern, Robotics | Austin, Texas, United States; South San Francisco, California, United States | 2026-11-25 | [Apply](https://boards.greenhouse.io/neuralink/jobs/5469305003?gh_jid=5469305003) |
+| Nvidia | Business Operations Innovation Intern, Software and Services Operations – 2027 | US, CA, Santa Clara | 2026-12-07 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Business-Operations-Innovation-Intern--Software-and-Services-Operations---2027_JR2029794) |
+| Nvidia | NVIDIA 2027 Internships: Autonomous Vehicles and Robotics | US, CA, Santa Clara | 2026-12-07 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Autonomous-Vehicles-and-Robotics_JR2023496) |
+| Nvidia | NVIDIA 2027 Internships: Software Engineering | US, CA, Santa Clara | 2026-12-07 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495) |
+| Nvidia | NVIDIA 2027 Internships: Systems Software Engineering | US, CA, Santa Clara | 2026-12-07 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Systems-Software-Engineering_JR2023492) |
+| Nvidia | NVIDIA Spring 2027 Internships: Developer and Performance Technology | US, CA, Santa Clara | 2026-12-07 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-Spring-2027-Internships--Developer-and-Performance-Technology_JR2023499) |
 | Palantir | Forward Deployed Software Engineer, Internship - France | New York, NY | 2026-11-25 | [Apply](https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f) |
 | Palantir | Forward Deployed Software Engineer, Internship - US Government | Honolulu, HI | 2026-11-25 | [Apply](https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e) |
 | Palantir | Forward Deployed Software Engineer, Internship - US Government | New York, NY | 2026-11-25 | [Apply](https://jobs.lever.co/palantir/e0010393-c300-446f-bf67-fa2ef067f16f) |
@@ -287,8 +337,8 @@ dates and work eligibility vary.
 | Ramp | Software Engineering Intern, Backend | New York, NY (HQ) | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04) |
 | Ramp | Software Engineering Intern, Frontend | New York, NY (HQ) | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/ramp/a13ae586-f4cb-4385-8822-c42b9b54ed74) |
 | Ramp | Software Engineering Intern, iOS | New York, NY (HQ) | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/ramp/b66be397-240b-41a6-9b05-493299b270a9) |
-| Rocket Lab Corporation | Ground Systems Engineering Intern Spring 2027 | Middle River, MD | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8042094003) |
 | Rocket Lab Corporation | Ground Systems Engineering Intern Spring 2027 | Stennis Space Center, MS | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8007204003) |
+| Rocket Lab Corporation | Ground Systems Engineering Intern Spring 2027 | Middle River, MD | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8042094003) |
 | Schonfeld | 2027 Data Science Intern | New York, New York, United States | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8171692) |
 | Schonfeld | 2027 Platform Engineering Intern | New York, New York, United States | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8171699) |
 | SeatGeek | Software Engineer - Internship | New York, New York | 2026-11-25 | [Apply](https://seatgeek.com/jobs/8227553?gh_jid=8227553) |
