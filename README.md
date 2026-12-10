@@ -5,7 +5,7 @@ applications for you.
 
 ## Pick how you want to start
 
-| | 🚀 Option A: Just a prompt | 🛠️ Option B: Full setup |
+| | 🚀 Option A: Just a prompt (COPY THIS TO INSTALL) | 🛠️ Option B: Full setup |
 | --- | --- | --- |
 | Time | About 2 minutes | About 15 minutes |
 | You need | Muse and your resume | Muse, GitHub, and optionally Claude Code or Codex |
