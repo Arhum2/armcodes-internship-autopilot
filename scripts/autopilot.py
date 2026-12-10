@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
 """Setup helper for the internship autopilot. Python 3.9+, standard library only.
 
-  python scripts/autopilot.py init   <private-folder>              create your private files
-  python scripts/autopilot.py jobs   <private-folder> [--list F]   build your job list (job boards, and/or your own links)
-  python scripts/autopilot.py prompt <private-folder>              write your filled-in Muse prompt
-  python scripts/autopilot.py check  <private-folder>              what is still missing, and privacy checks
+  python scripts/autopilot.py init   <private-folder>   create your private files
+  python scripts/autopilot.py prompt <private-folder>   write your filled-in Muse prompt
+  python scripts/autopilot.py check  <private-folder>   what is still missing, and privacy checks
 
 <private-folder> holds YOUR personal files. It must be outside this public repository.
 """
@@ -19,10 +18,6 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent
-sys.path.insert(0, str(HERE))
-
-import geo           # noqa: E402
-import public_list   # noqa: E402
 
 DEFAULT_PROFILE = {
     "github_username": "",
@@ -35,14 +30,9 @@ DEFAULT_PROFILE = {
     "cannot": "",
     "authorization": [{"country": "", "authorized": "", "needs_sponsorship": ""}],
     "daily_limit": 10,
-    "only_words": [],
-    "skip_words": [],
-    "extra_boards": {"greenhouse": [], "lever": [], "ashby": []},
-    "job_source": "shared",
 }
 REQUIRED = ("github_username", "locations", "graduation", "school", "program")
 SHARED_LIST = "https://github.com/Arhum2/armcodes-internship-autopilot"
-URL = re.compile(r"https?://[^\s,|<>()\"']+")
 
 
 def private_dir(path):
@@ -76,61 +66,6 @@ def init(folder):
           "Now put your resume there as resume.pdf.")
 
 
-def read_own_list(path):
-    """[{company, title, location, url}] from any text/CSV/Markdown file: every line with a link counts."""
-    jobs = []
-    for line in Path(path).read_text(encoding="utf-8", errors="replace").splitlines():
-        match = URL.search(line)
-        if not match:
-            continue
-        label = [p.strip(" -*[]#") for p in re.split(r"[,|\t]", line.replace(match.group(0), "")) if p.strip(" -*[]()#")]
-        jobs.append({"company": label[0] if label else "", "title": label[1] if len(label) > 1 else "",
-                     "location": label[2] if len(label) > 2 else "", "url": match.group(0).rstrip(".")})
-    return jobs
-
-
-def matches(job, profile):
-    title = job["title"].lower()
-    countries = {c.strip().lower() for c in profile["countries"]}
-    in_country = (("canada" in countries and geo.in_canada(job["location"]))
-                  or (countries & {"us", "usa", "united states"} and geo.in_us(job["location"])))
-    term_ok = job.get("term") == "Other terms" or not profile["terms"] or job.get("term") in profile["terms"]
-    only = [w.lower() for w in profile["only_words"]]
-    return bool(in_country and term_ok and (not only or any(w in title for w in only))
-                and not any(w.lower() in title for w in profile["skip_words"]))
-
-
-def done_links(folder):
-    path = folder / "results.txt"
-    return {u.rstrip("/") for u in URL.findall(path.read_text(encoding="utf-8"))} if path.exists() else set()
-
-
-def jobs(folder, own_list=None, collect=public_list.collect):
-    profile = load_profile(folder)
-    found = []
-    if own_list:
-        found += read_own_list(own_list)                       # the user's own links are never filtered out
-    if profile["job_source"] != "own" or not own_list:
-        boards = {k: list(v) + list(profile["extra_boards"].get(k, [])) for k, v in public_list.BOARDS.items()}
-        scraped, answered = collect(boards=boards)
-        found += [j for j in scraped if matches(j, profile)]
-        print(f"{answered} company job boards answered.")
-    skip, seen, rows = done_links(folder), set(), []
-    for job in found:
-        key = job["url"].rstrip("/")
-        if key not in skip and key not in seen:
-            seen.add(key)
-            rows.append(job)
-    order = {"Winter 2027": 0, "Summer 2027": 1}
-    rows.sort(key=lambda j: (order.get(j.get("term"), 2), not geo.in_canada(j.get("location", ""))))
-    lines = ["# My job list", "", f"{len(rows)} jobs. Apply in order. Skip any link already in results.txt.", ""]
-    for i, j in enumerate(rows, 1):
-        head = " - ".join(x for x in (j.get("company"), j.get("title"), j.get("location")) if x) or "(see link)"
-        lines += [f"{i}. {head}", f"   Link: {j['url']}", ""]
-    (folder / "my-jobs.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"Wrote {len(rows)} jobs to {folder / 'my-jobs.md'}")
-
-
 def build_prompt(profile, template):
     auth = []
     for a in profile["authorization"]:
@@ -140,10 +75,7 @@ def build_prompt(profile, template):
     missing = [k for k in REQUIRED if not str(profile.get(k, "")).strip()] + ([] if auth else ["authorization"])
     if missing:
         raise SystemExit("profile.json is missing: " + ", ".join(missing))
-    if profile["job_source"] == "shared":
-        source = f"- Job list (public, read only):\n  {SHARED_LIST}"
-    else:
-        source = "- Job list: `my-jobs.md` in my private repo."
+    source = f"- Job list (public, read only):\n  {SHARED_LIST}"
     values = {"[TERMS]": ", ".join(profile["terms"]) or "any", "[LOCATIONS]": profile["locations"],
               "[GRADUATION]": f"{profile['graduation']}, {profile['school']}, {profile['program']}",
               "[CANNOT]": profile["cannot"] or "nothing in particular", "[USERNAME]": profile["github_username"],
@@ -207,13 +139,11 @@ def check(folder):
 
 
 def main(argv):
-    if len(argv) < 3 or argv[1] not in ("init", "jobs", "prompt", "check"):
+    if len(argv) < 3 or argv[1] not in ("init", "prompt", "check"):
         raise SystemExit(__doc__)
     folder = private_dir(argv[2])
     if argv[1] == "init":
         return init(folder)
-    if argv[1] == "jobs":
-        return jobs(folder, argv[argv.index("--list") + 1] if "--list" in argv else None)
     if argv[1] == "prompt":
         return prompt(folder)
     return check(folder)

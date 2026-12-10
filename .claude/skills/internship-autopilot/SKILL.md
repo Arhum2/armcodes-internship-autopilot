@@ -1,6 +1,6 @@
 ---
 name: internship-autopilot
-description: Set a person up to apply to internships with Meta's Muse agent using this repo. Use when they say "set me up", "get started", ask how to use this repo, want a job list, or want to add their own job links or companies.
+description: Set a person up to apply to internships with Meta's Muse agent using this repo. Use when they say "set me up", "get started", ask how to use this repo, or want to see the job list.
 ---
 
 # Internship autopilot setup
@@ -34,14 +34,8 @@ Ask **one question at a time**. Skip anything you already know.
    authorized and whether they need sponsorship (use their exact answers; if unsure, tell them to check and do not
    guess); daily limit (suggest 10). Leave demographic questions out unless they ask; if they do, copy
    `templates/eeo-answers.md` to their private folder and say it is sensitive and optional.
-6. **Jobs.** Offer three choices and set `job_source` in the profile:
-   - `shared`: Muse reads this repo's public list (simplest).
-   - `scrape`: their own filtered list from company job boards: `python scripts/autopilot.py jobs <folder>`. They can
-     narrow with `only_words` / `skip_words`, and add companies in `extra_boards` (the board name from a
-     greenhouse.io, lever.co or ashbyhq.com address). Verify a new board by running the command and checking results.
-   - `own`: their own links in any text, CSV or Markdown file:
-     `python scripts/autopilot.py jobs <folder> --list <file>`.
-   Run the command for `scrape` or `own` and show them the first few lines of `my-jobs.md`.
+6. **Jobs.** Nothing to set up: Muse reads the public list in this repo, which is refreshed every day. Show them the
+   "Open roles" section of the README so they know what is there.
 7. **Prompt.** `python scripts/autopilot.py prompt <folder>`; show it and confirm the work authorization lines.
 8. **Private GitHub repo** named `my-job-pack`. If `gh` is installed and logged in, offer:
    `gh repo create my-job-pack --private --source <folder> --push` (after `git init` and a commit there, with their
@@ -51,8 +45,9 @@ Ask **one question at a time**. Skip anything you already know.
     `muse-prompt.md`; ask Muse to confirm it can read the files; review the first applications before saying "go".
 
 ## Later requests
-- "Find new jobs": run `jobs` again (links already in `results.txt` are left out; pull their repo first so the log is
-  current), show the changes, and push only with their yes.
-- "Add these links / this company": update their list file or `extra_boards`, then run `jobs`.
+- "Find new jobs": the public list updates itself every day. Tell them to send Muse: *"Re-read the job list, skip
+  anything already in results.txt, and continue."*
+- A job or company that is not on the list: this repo has no way to add jobs. Tell them they can apply to it
+  themselves, or paste the link into Muse and ask it to fill in that one application in review mode.
 
 Finish by telling them exactly what is done, what is left for them, and how to run it tomorrow.

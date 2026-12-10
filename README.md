@@ -10,7 +10,7 @@ applications for you.
 | Time | About 2 minutes | About 15 minutes |
 | You need | Muse and your resume | Muse, GitHub, and optionally Claude Code or Codex |
 | Your files and application log | Stay in your Muse chat | Saved in your own private GitHub repo |
-| Jobs | The list below | The list below, your own filtered search, or your own links |
+| Jobs | The list below | The list below |
 
 ## 🚀 Option A: Just a prompt  (**COPY THIS TO INSTALL**)
 

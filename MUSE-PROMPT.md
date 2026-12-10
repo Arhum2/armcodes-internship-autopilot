@@ -41,7 +41,7 @@ Never write any of my personal details to a public place.
   relevant, log `needs-me`.
 
 ## How to apply
-1. Work down the job list in order, only jobs matching my search. Skip any link already in `results.txt`.
+1. Work down the job list in order, only jobs matching my terms and locations. Skip any link already in `results.txt`.
 2. Read the requirements first. If I clearly do not meet one (graduation window, citizenship, year of study,
    location), log `skipped` with the requirement.
 3. Fill every required field and attach `resume.pdf`.
